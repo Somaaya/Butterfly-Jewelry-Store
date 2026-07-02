@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Rings </title>
+</head>
+<div id="logoutModal" class="logout-modal">
+
+    <div class="logout-box">
+
+        <i class="fas fa-right-from-bracket"></i>
+
+        <h2>Log Out</h2>
+
+        <p>Are you sure you want to log out?</p>
+
+        <div class="logout-buttons">
+
+            <button onclick="closeLogout()">
+                Cancel
+            </button>
+
+            <button class="confirm-btn" onclick="logout()">
+                Log Out
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<body>
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="img">
+                <img src="images/P1.jpg" alt="profile">
+                </div>
+                <h4>Butterfly</h4>
+                </li>
+
+             <li>
+                <a href="index.html" >
+                <i class="fas fa-home"></i>
+                <h4>Home</h4>
+            </a>
+        </li>
+
+        <li>
+                <a href="rings.html">
+                <i class="fas fa-ring"></i>
+                <h4>Rings</h4>
+            </a>
+        </li>
+
+         <li>
+                <a href="necklaces.html">
+                <i class="fas fa-gem"></i>
+                <h4>Necklaces</h4>
+            </a>
+        </li>
+
+        <li>
+                <a href="bracelets.html">
+                <i class="fa-solid fa-circle-notch"></i>
+                <h4>Bracelets</h4>
+            </a>
+        </li>
+
+         <li>  
+    <div class="cart-icon">
+                <a href="cart.html">
+                <i class="fas fa-cart-shopping"></i>
+                <span></span>
+                  <h4>Cart</h4>
+                  </div>
+            </a>
+        </li>
+
+        <li class="log-out">
+   <a href="#" onclick="openLogout()">
+    <i class="fas fa-right-from-bracket"></i>
+    <h4>Log Out</h4>
+</a>
+</li>
+
+        </ul>
+    </div>
+
+       <div class="content">
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search "
+                onkeyup="searchProducts()">
+        </div>
+
+        <section class="home">
+            <img src="images/r7.png" alt="Butterfly Jewelry">
+              
+        </section>
+
+        <section class="collection">
+    <h2>Rings Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="images/r1.jpg" alt="">
+            <h3>Silver Wings Ring </h3>
+            <div class="rating">
+    ★★★★★
+</div>
+           <div class="card-footer">
+        <span class="price">2,500 SAR</span>
+       <i class="fas fa-cart-shopping add-cart"></i>
+    </div>
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+    </div>
+        </div>
+
+            <div class="card">
+            <img src="images/r5.jpg" alt="">
+            <h3>Silver Dream Ring </h3>
+            <div class="rating">
+    ★★★★★
+</div>
+           <div class="card-footer">
+        <span class="price">4,500 SAR </span>
+        <i class="fas fa-cart-shopping add-cart"></i>
+    </div>
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+    </div>
+        </div>
+    
+            <div class="card">
+            <img src="images/r2.jpg" alt="">
+            <h3>Moonlight  Ring </h3>
+            <div class="rating">
+    ★★★★★
+</div>
+           <div class="card-footer">
+        <span class="price">2,000 SAR</span>
+       <i class="fas fa-cart-shopping add-cart"></i>
+    </div>
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+    </div>
+        </div>
+
+                  <div class="card">
+            <img src="images/r4.jpg" alt="">
+            <h3>Butterfly Bloom Ring </h3>
+            <div class="rating">
+    ★★★★★
+</div>
+           <div class="card-footer">
+        <span class="price">4,900 SAR </span>
+       <i class="fas fa-cart-shopping add-cart"></i>
+    </div>
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+    </div>
+        </div>
+
+         <div class="card">
+            <img src="images/r3.webp" alt="">
+            <h3>Golden Wings Ring </h3>
+            <div class="rating">
+    ★★★★★
+</div>
+           <div class="card-footer">
+        <span class="price">4,500 SAR</span>
+        <i class="fas fa-cart-shopping add-cart"></i>
+    </div>
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+    </div>
+        </div>
+
+
+ <div class="card">
+            <img src="images/r6.webp" alt="">
+            <h3>Elegant Whisper Ring </h3>
+            <div class="rating">
+    ★★★★★
+</div>
+           <div class="card-footer">
+        <span class="price">2,500 SAR </span>
+       <i class="fas fa-cart-shopping add-cart"></i>
+    </div>
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+    </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+    
+   <footer>
+    <p>© 2026 Butterfly Jewelry</p>
+    <p>Made by<a href="https://www.linkedin.com/in/somaya-almutairi"> Somaya Almutiri</a> <i class="fa-regular fa-heart"></i></p>
+</footer>
+
+    </div>
+
+
+  <script  src="main.js"></script>
+</body>
+</html>
